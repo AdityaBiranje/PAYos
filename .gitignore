@@ -1,0 +1,44 @@
+# System Files
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+
+# IDEs and Editors
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+.project
+.classpath
+.settings/
+.factorypath
+
+# Maven / Java Build Artifacts
+backend/target/
+backend/bin/
+backend/mvn-dist/
+backend/dependency-reduced-pom.xml
+*.jar
+*.war
+*.ear
+
+# Frontend Build & Dependency Artifacts
+frontend/node_modules/
+frontend/dist/
+frontend/.svelte-kit/
+frontend/.next/
+frontend/build/
+frontend/out/
+*.tsbuildinfo
+
+# Local Environment Variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Docker Data Volumes
+postgres_data/
