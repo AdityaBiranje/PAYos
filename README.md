@@ -351,4 +351,4 @@ When demonstrating **PayOS-Lite** in an engineering interview, follow this conci
 6. **Autonomous AI Agent in Action**:
    - Switch to **AI Assistant** tab.
    - Click: *"Detect anomalies on account ACC-10001 and draft a compliance note"*.
-   - Point out the **transparent tool invocation badges** (`@Tool detectAnomalies`, `@Tool draftComplianceNote`) proving real database execution rather than LLM hallucination.
+
